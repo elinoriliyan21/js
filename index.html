@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Административен панел - вход</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1>Вход в административния панел</h1>
+        <form id="loginForm">
+            <label for="username">Потребителско име</label>
+            <input type="text" id="username" name="username" placeholder="admin" required>
+
+            <label for="password">Парола</label>
+            <input type="password" id="password" name="password" placeholder="1234" required>
+
+            <button type="button" id="loginButton">Login</button>
+        </form>
+        <div id="result" class="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

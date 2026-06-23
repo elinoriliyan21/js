@@ -1,0 +1,105 @@
+:root {
+    --background: #000000;
+    --card: #07120f;
+    --text: #7efc4c;
+    --muted: #4f7751;
+    --border: #144f20;
+    --accent: #8bff7f;
+    --error: #ff3d3d;
+    --success: #7efc4c;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    background: radial-gradient(circle at top, #081205 0%, #000000 50%);
+    color: var(--text);
+}
+
+.login-container {
+    width: min(440px, calc(100% - 32px));
+    padding: 36px;
+    background: rgba(2, 16, 8, 0.95);
+    border: 1px solid rgba(126, 252, 76, 0.25);
+    border-radius: 18px;
+    box-shadow: 0 0 40px rgba(126, 252, 76, 0.12);
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-size: 1.9rem;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+input {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(126, 252, 76, 0.16);
+    border-radius: 10px;
+    background: #09180d;
+    color: var(--text);
+    font-size: 1rem;
+}
+
+input::placeholder {
+    color: var(--muted);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid rgba(126, 252, 76, 0.4);
+    border-radius: 10px;
+    background: #07120f;
+    color: var(--accent);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 0 18px rgba(126, 252, 76, 0.35);
+}
+
+.result {
+    min-height: 48px;
+    margin-top: 20px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background: rgba(14, 32, 17, 0.9);
+    font-weight: 700;
+    text-align: center;
+    color: var(--text);
+}
+
+.result.success {
+    color: var(--success);
+    border-color: rgba(126, 252, 76, 0.5);
+    background: rgba(18, 44, 18, 0.95);
+}
+
+.result.error {
+    color: var(--error);
+    border-color: rgba(255, 61, 61, 0.5);
+    background: rgba(45, 13, 13, 0.95);
+}
